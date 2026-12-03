@@ -12,6 +12,9 @@ Files in this folder, in study order:
 | 05 | 05_EVALS_OBSERVABILITY_SAFETY.md | LLM evals (Ragas, DeepEval, G-Eval), observability, guardrails, OWASP LLM Top 10 |
 | 06 | 06_AZURE_SYSTEM_DESIGN_ENGINEERING.md | Azure AI stack, LLM gateway design, system design rounds, FastAPI/Docker/CI-CD |
 | 07 | 07_QUESTION_BANK.md | 150+ likely questions with model answers, incl. tough/trap questions + coding snippets |
+| 08 | 08_FOLLOW_UP_QUESTIONS.md | Follow-up drill-downs: why Docker, why CI/CD, 10k-page ingestion, 2-page incremental update |
+| 09 | 09_FRAMEWORKS_REVISION_WITH_ANALOGIES.md | Every framework/concept with a real-world analogy to remember it |
+| 10 | 10_DEEP_ALGORITHMS_COMPANY_PREP.md | Deep Algorithms: identity security basics, how your work maps, domain Q&A, questions to ask them |
 
 ---
 
@@ -129,7 +132,7 @@ compared to what baseline.** If a number can't be defended, soften the wording i
 | 4 | File 03 RAG deep dive | Q&A RAG section in file 07 – answer aloud before reading |
 | 5 | File 04 Agents & MCP | Build a tiny LangGraph ReAct agent + tiny MCP server (1 h each) |
 | 6 | File 05 Evals/observability/safety + file 06 system design | Do 2 system design questions on paper, 35 min each |
-| 7 | File 07 full mock – ask someone to quiz you randomly | Rest. Re-read section 2 of this file |
+| 7 | File 10 (company + identity security) and file 08 follow-ups; then file 07 mock quiz | Rest. Re-read section 2 of this file + file 09 analogies |
 
 ---
 
