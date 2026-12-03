@@ -11,7 +11,7 @@ Files in this folder, in study order:
 | 04 | 04_AGENTS_AND_MCP.md | Agentic AI, ReAct, LangGraph/AutoGen/CrewAI, multi-agent patterns, MCP in depth |
 | 05 | 05_EVALS_OBSERVABILITY_SAFETY.md | LLM evals (Ragas, DeepEval, G-Eval), observability, guardrails, OWASP LLM Top 10 |
 | 06 | 06_AZURE_SYSTEM_DESIGN_ENGINEERING.md | Azure AI stack, LLM gateway design, system design rounds, FastAPI/Docker/CI-CD |
-| 07 | 07_QUESTION_BANK.md | 150+ likely questions with model answers, incl. tough/trap questions + coding snippets |
+| 07 | 07_QUESTION_BANK.md | 97 likely questions with model answers, incl. tough/trap questions, coding snippets, behavioral |
 | 08 | 08_FOLLOW_UP_QUESTIONS.md | Follow-up drill-downs: why Docker, why CI/CD, 10k-page ingestion, 2-page incremental update |
 | 09 | 09_FRAMEWORKS_REVISION_WITH_ANALOGIES.md | Every framework/concept with a real-world analogy to remember it |
 | 10 | 10_DEEP_ALGORITHMS_COMPANY_PREP.md | Deep Algorithms: identity security basics, how your work maps, domain Q&A, questions to ask them |
